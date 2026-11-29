@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+    <div>
+        <head>
+            <title>Omer's Portfolio</title>
+            <link rel="stylesheet", href="../portfolio/portfolio.css">
+            <link rel="preconnect" href="https://fonts.googleapis.com">
+            <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+            <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap" rel="stylesheet">
+            <link href="https://fonts.googleapis.com/css2?family=Fjalla+One&family=Major+Mono+Display&display=swap" rel="stylesheet">
+            <link href="https://fonts.googleapis.com/css2?family=Audiowide&display=swap" rel="stylesheet">
+
+        </head>
+    </div>
+    <div>
+        <body id="top">
+            <div id="header">
+                <div>
+                    <a href="#top"><button id="home-btn"><img src="../portfolio/Images/home.png" alt="Home" id="home-icon"></button></a>
+                </div>
+                <div>
+                    <nav id="nav-bar">
+                        <li class="nav-item-3"><a href="" title="Goes to Skills"><button class="nav-button-3">My Skills</button></a></li>
+                        <li class="nav-item-4"><a href="" title="Goes to Projects"><button class="nav-button-4">My Projects</button></a></li>
+                        <li class="nav-item-5"><a href="" title="Goes to About Me"><button class="nav-button-5">My Interests</button></a></li>
+                    </nav>
+                </div>
+            </div>
+            <br>
+            <div id="profile">
+                <section>
+                    <div>
+                        <img src="../portfolio/Images/Van Gogh–Inspired Selfie Portrait.png" />
+                    </div>
+                    <div id="para1">
+                        <p id="profile-text-1">My Name is <strong id="word">Omer Shafiq</strong>.</p>
+                        <script>
+                            const el = document.getElementById("word");
+
+                            function randomColor() {
+                                return `hsl(${Math.floor(Math.random() * 360)}, 80%, 55%)`;
+                            }
+
+                            setInterval(() => {
+                                el.style.color = randomColor();
+                            }, 1000);
+                        </script>
+                    </div> 
+                    <div id="para2">
+                        <p id="profile-text-2">I am a passionate web developer with experience in creating dynamic and responsive websites. 
+                        I have a strong foundation in <em>HTML</em>, <em>CSS</em>, and <em>JavaScript</em>, and I am always eager to learn new 
+                        technologies and improve my skills.</p>
+                    </div>
+                </section>
+                <div id="audio">
+                <audio id="myaudio" controls autoplay muted loop>
+                    <source src="../portfolio/Sound Samples/Hazelwood - At Ease (freetouse.com).mp3" type="audio/mpeg">
+                </audio>
+                <script>
+                    var audio = document.getElementById("myaudio");
+                    audio.volume = 0.03;
+                </script>
+            </div>
+            </div>
+            <div id="about-me">
+                <div id="">
+                <a href=""><button id="resume">
+                    <img class="img-one" src="../portfolio/Images/resume_Logo.png" title="Link to my resume"/>
+                    <p>Resume</p>
+                </button></a>
+                <a href="https://www.linkedin.com/in/omer-shafiq-013b09356/" target="_blank"><button id="link">
+                    <img class="img-two" src="../portfolio/Images/LinkedIn_Logo.png" title="LinkedIn Profile" />
+                    <p>LinkedIn</p>
+                </button></a>
+                </div>
+                <div id="contact">
+                    <p id="email"><img src="../portfolio/Images/mail-inbox-app.png"/>My Email: omarshafiq22@outlook.com</p>
+                </div>
+            </div>
+            <br>
+            <br>
+            <br>
+            <div>
+                <h2 id="skill-name">My Skills</h2>
+                <hr>
+                <br>
+                <div id="icons">
+                    <li class="skill">HTML<img src="../portfolio/Images/html.png" alt="HTML" class="skill-icon"></li>
+                    <li class="skill">CSS<img src="../portfolio/Images/css-3.png" alt="CSS" class="skill-icon"></li>
+                    <li class="skill">JavaScript<img src="../portfolio/Images/java-script.png" alt="JavaScript" class="skill-icon"></li>
+                    <li class="skill">TypeScript<img src="../portfolio/Images/typescript.png" alt="TypeScript" class="skill-icon"></li>
+                    <li class="skill">Angular<img src="../portfolio/Images/angular-brands-solid-full.svg" alt="Angular" class="skill-icon"></li>
+                    <li class="skill">SQL<img src="../portfolio/Images/sql-server.png" alt="SQL" class="skill-icon"></li>
+                    <li class="skill">React<img src="../portfolio/Images/react.png" alt="React" class="skill-icon"></li>
+                    <li class="skill">Node JS<img src="../portfolio/Images/nodejs.png" alt="Node JS" class="skill-icon"></li>
+                </div>
+            </div>
+            <hr>
+            <div id="projects">
+                <p><h2>My Projects</h2></p>
+                <hr>
+                <br>
+                <a href=""><li>(insert Project)</li></a>
+                <a href=""><li>(insert Project)</li></a>
+                <a href=""><li>(insert Project)</li></a>
+            </div>
+            <hr>
+            <hr>
+            <div id="hobbies">
+                <p><h2>My Hobbies</h2></p>
+                <hr>
+                <br>
+                <div>
+                    <p>My hobbies include:</p>
+                    <li class="hobby">Learning new languages for coding <img src="../portfolio/Images/programming.png" alt="Languages" class="skill-icon"></li>
+                    <li class="hobby">Video Games <img src="../portfolio/Images/game-console.png" alt="Video Games" class="skill-icon"></li>
+                    <li class="hobby">Reading <img src="../portfolio/Images/stack-of-books.png" alt="Reading" class="skill-icon"></li>
+                    <li class="hobby">Traveling <img src="../portfolio/Images/traveling.png" alt="Traveling" class="skill-icon"></li>
+                </div>
+                <div></div>
+                
+            </div>
+            <script src="../javascript/portfolio.js"></script>
+        </body>
+    </div>
+    <div>
+        <footer>
+
+        </footer>
+    </div>
+</html>
